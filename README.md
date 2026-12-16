@@ -104,7 +104,7 @@ Más detalles en **https://haptos.app/cuenta** (sección Automatización · CLI 
 - **No puedo controlar el teléfono:** vuelve a emparejar por Bluetooth desde el teléfono y comprueba que Haptos aparece como dispositivo emparejado en Windows.
 - **El correo de verificación no llega:** revisa spam; desde la app puedes pulsar **Reenviar** en el aviso «Confirma tu correo».
 - **Antivirus/SmartScreen muestra aviso:** es normal si el instalador no está firmado; verifica el SHA-256 antes de ejecutar.
-- **Soporte:** escríbenos a **soporte@haptos.app** indicando versión de Windows, modelo de teléfono y qué paso falla.
+- **Soporte:** escríbenos por **WhatsApp al +51 941 614 055** (https://wa.me/51941614055) o a **soporte@haptos.app** indicando versión de Windows, modelo de teléfono y qué paso falla.
 
 ## Notas de la versión 1.1.0
 
@@ -118,6 +118,6 @@ Más detalles en **https://haptos.app/cuenta** (sección Automatización · CLI 
 
 ## Aviso legal
 
-Haptos Mirror es software propietario. Este repositorio distribuye únicamente los binarios oficiales y las notas de versión. Incluye componentes de código abierto bajo sus respectivas licencias; para consultas sobre el código fuente correspondiente de dichos componentes escribe a **soporte@haptos.app**.
+Haptos Mirror es software propietario. Este repositorio distribuye únicamente los binarios oficiales y las notas de versión. Incluye componentes de código abierto bajo sus respectivas licencias; para consultas sobre el código fuente correspondiente de dichos componentes escríbenos por WhatsApp (+51 941 614 055) o a **soporte@haptos.app**.
 
 © Haptos. Todos los derechos reservados.
