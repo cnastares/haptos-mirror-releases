@@ -6,14 +6,14 @@
 
 ## Descarga
 
-Última versión: **v1.1.6** (Windows 10/11 de 64 bits).
+Última versión: **v1.1.7** (Windows 10/11 de 64 bits).
 
 | Archivo | Descripción |
 |---|---|
-| [Haptos-Mirror-Setup-1.1.6.exe](https://github.com/cnastares/haptos-mirror-releases/releases/download/v1.1.6/Haptos-Mirror-Setup-1.1.6.exe) | Instalador recomendado (asistente paso a paso) |
-| [Haptos-Mirror-1.1.6-win64.zip](https://github.com/cnastares/haptos-mirror-releases/releases/download/v1.1.6/Haptos-Mirror-1.1.6-win64.zip) | Versión portable (descomprimir y ejecutar) |
-| [SHA256SUMS.txt](https://github.com/cnastares/haptos-mirror-releases/releases/download/v1.1.6/SHA256SUMS.txt) | Sumas SHA-256 para verificar la descarga |
-| [latest.json](https://github.com/cnastares/haptos-mirror-releases/releases/download/v1.1.6/latest.json) | Manifiesto firmado de actualización automática |
+| [Haptos-Mirror-Setup-1.1.7.exe](https://github.com/cnastares/haptos-mirror-releases/releases/download/v1.1.7/Haptos-Mirror-Setup-1.1.7.exe) | Instalador recomendado (asistente paso a paso) |
+| [Haptos-Mirror-1.1.7-win64.zip](https://github.com/cnastares/haptos-mirror-releases/releases/download/v1.1.7/Haptos-Mirror-1.1.7-win64.zip) | Versión portable (descomprimir y ejecutar) |
+| [SHA256SUMS.txt](https://github.com/cnastares/haptos-mirror-releases/releases/download/v1.1.7/SHA256SUMS.txt) | Sumas SHA-256 para verificar la descarga |
+| [latest.json](https://github.com/cnastares/haptos-mirror-releases/releases/download/v1.1.7/latest.json) | Manifiesto firmado de actualización automática |
 
 También puedes descargar desde la web oficial: **https://haptos.app/#descargar**.
 
@@ -23,14 +23,14 @@ También puedes descargar desde la web oficial: **https://haptos.app/#descargar*
 
 PowerShell:
 ```powershell
-Get-FileHash .\Haptos-Mirror-Setup-1.1.6.exe -Algorithm SHA256
+Get-FileHash .\Haptos-Mirror-Setup-1.1.7.exe -Algorithm SHA256
 # Debe coincidir con SHA256SUMS.txt
 ```
 
 SHA-256 de esta versión:
 ```
-523c63138fa6803abc6b208d0d72eca92c1db4ab06d44d53839ed1482f021c0c  Haptos-Mirror-Setup-1.1.6.exe
-9753f5f624df6597316d0f4a444d9095a7ce1170dbcc8579d6452e79d5e6be20  Haptos-Mirror-1.1.6-win64.zip
+04599d8309f9d274159b83071730d796cc01b139819a29ac89cb906592777088  Haptos-Mirror-Setup-1.1.7.exe
+0b8531d54babbef77d4417832460630096a2ba9a6dd525ec00a4f8803decebf1  Haptos-Mirror-1.1.7-win64.zip
 ```
 
 ## Requisitos
@@ -43,7 +43,7 @@ SHA-256 de esta versión:
 
 ## Instalación
 
-1. Descarga `Haptos-Mirror-Setup-1.1.6.exe` y ejecútalo.
+1. Descarga `Haptos-Mirror-Setup-1.1.7.exe` y ejecútalo.
 2. Si Windows SmartScreen muestra un aviso (el instalador aún no está firmado con certificado de pago), pulsa **«Más información» → «Ejecutar de todas formas»**.
 3. Sigue el asistente (siguiente → instalar → finalizar). Se instala en `%LOCALAPPDATA%\Programs\HaptosMirror`.
 4. Abre **Haptos Mirror** desde el menú Inicio o el acceso directo del escritorio.
@@ -109,8 +109,9 @@ Más detalles en **https://haptos.app/cuenta** (sección Automatización · CLI 
 - **Antivirus/SmartScreen muestra aviso:** es normal si el instalador no está firmado; verifica el SHA-256 antes de ejecutar.
 - **Soporte:** escríbenos por **WhatsApp al +51 941 614 055** (https://wa.me/51941614055) o a **soporte@haptos.app** indicando versión de Windows, modelo de teléfono y qué paso falla.
 
-## Notas de la versión 1.1.6
+## Notas de la versión 1.1.7
 
+- Auto-actualización corregida: el instalador silencioso ya no se cierra a sí mismo (se quitó `/T` de `taskkill` en `Haptos-Mirror.iss`), completa la actualización y reabre Haptos.
 - Instancia única: al abrir Haptos por segunda vez se trae al frente la ventana existente.
 - Sin consola fugaz al iniciar y menor consumo en segundo plano (caché de detección del dongle BLE).
 - Actualización automática con manifiesto firmado y aviso al usuario.
